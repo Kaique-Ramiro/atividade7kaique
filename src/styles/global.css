@@ -1,0 +1,23 @@
+:root {
+  font-size: 100%;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  font-family: 'Arial', sans-serif;
+  color: var(--text-main);
+}
+
+input,
+button {
+  font-family: inherit;
+  font-size: 1rem; 
+}
